@@ -1,0 +1,225 @@
+Here are clear exam notes based on the given document about Transistors:
+
+Transistor – Exam Notes
+1. Definition
+
+A transistor is a semiconductor device used to amplify or switch electronic signals and electrical power.
+
+It is one of the basic building blocks of modern electronic devices.
+
+2. Structure
+
+A transistor is made of semiconductor material.
+
+It usually has three terminals used for connection in an electronic circuit.
+
+A voltage or current applied to one pair of terminals controls the current through another pair.
+
+3. Working Principle
+
+The input signal controls the output signal.
+
+Since the output power can be greater than the input power, a transistor can amplify signals.
+
+4. Importance of Transistors
+
+Transistors are key active components in modern electronics.
+
+They are considered one of the greatest inventions of the 20th century.
+
+Used in almost all electronic devices.
+
+5. History of Transistor
+
+1925 – The concept of the Field Effect Transistor (FET) was proposed by Julius Edgar Lilienfeld.
+
+1947 – The first working transistor (point-contact transistor) was invented by:
+
+John Bardeen
+
+Walter Brattain
+
+William Shockley
+
+They received the Nobel Prize in Physics (1956) for this invention.
+
+6. MOSFET
+
+The Metal–Oxide–Semiconductor Field-Effect Transistor (MOSFET) is the most widely used transistor today.
+
+It was developed at Bell Labs between 1955 and 1960.
+
+7. Materials Used
+
+Most transistors are made from:
+
+Silicon
+
+Germanium
+
+Other semiconductor materials may also be used.
+
+8. Types of Transistors
+
+Field Effect Transistor (FET)
+
+Uses one type of charge carrier.
+
+Bipolar Junction Transistor (BJT)
+
+Uses two types of charge carriers.
+
+9. Advantages of Transistors
+
+Small in size
+
+Low power consumption
+
+Reliable
+
+Used in integrated circuits
+
+10. Applications
+
+Transistors are used in:
+
+Radios
+
+Calculators
+
+Computers
+
+Integrated Circuits
+
+Electronic switching and amplification
+
+11. Transistors vs Vacuum Tubes
+Transistors	Vacuum Tubes
+Smaller in size	Larger in size
+Consume less power	Consume more power
+Used in modern electronics	Used in early electronic devices
+
+Here are important exam questions from the topic “Transistors” based on the notes you provided.
+
+Important Questions – Transistors
+1 Mark / Very Short Questions
+
+What is a transistor?
+
+1.How many terminals does a transistor have?
+
+2.Name the inventors of the first transistor.
+
+3.In which year was the first transistor invented?
+
+4.What is the most widely used transistor today?
+
+5.Name two semiconductor materials used in transistors.
+
+6.What does MOSFET stand for?
+
+7.What does FET stand for?
+
+2 Mark Questions
+
+1.Define a transistor.
+
+2.Write the basic function of a transistor.
+
+3.What are the main components of a transistor?
+
+4.Write the difference between transistor and vacuum tube.
+
+5.Name the two main types of transistors.
+
+5 Mark Questions
+
+6.Explain the structure and working principle of a transistor.
+
+7.Describe the history of the invention of the transistor.
+
+8.Explain the importance of transistors in modern electronics.
+
+9.Write a short note on MOSFET.
+
+10.Explain the applications of transistors.
+
+10 Mark / Long Answer Questions
+
+1.Define a transistor and explain its structure, working, and applications.
+
+2.Explain the history and development of the transistor.
+
+3.Describe the different types of transistors.
+
+4.Compare transistors and vacuum tubes.
+
+5.Explain the importance of transistors in modern electronic devices.
+
+Here are the important formulas related to Transistors for exam preparation.
+
+Important Formulas – Transistors
+1. Current Relationship in BJT
+
+The total current in a transistor is:
+
+IE​=IC​+IB​
+2. Current Gain (Common Base)
+α=IE​IC​​
+3. Current Gain (Common Emitter)
+β=IB​IC​​
+
+1. Easy Level (Basic / 1–2 Marks)
+
+These questions test basic understanding and definitions.
+
+Examples:
+
+What is a transistor?
+
+How many terminals does a transistor have?
+
+Name the three terminals of a transistor.
+
+Who invented the first transistor?
+
+In which year was the transistor invented?
+
+What is the function of a transistor?
+
+What does MOSFET stand for?
+
+Name two semiconductor materials used in transistors.
+
+2. Medium Level (Understanding / 3–5 Marks)
+
+These questions test concept explanation and short descriptions.
+
+Examples:
+
+Explain the working principle of a transistor.
+
+Describe the structure of a transistor.
+
+Write a short note on MOSFET.
+
+Explain the importance of transistors in electronics.
+
+Write the difference between transistor and vacuum tube.
+
+Explain the types of transistors (BJT and FET).
+. Hard Level (Analytical / 8–10 Marks)
+
+These questions test deep understanding and detailed explanations.
+
+Examples:
+
+Define a transistor and explain its structure, working, and applications.
+
+Describe the history and development of the transistor.
+
+Explain the working of BJT with diagram.
+
+Compare BJT and FET transistors.
+
+Explain the role of transistors in modern electronic devices.
